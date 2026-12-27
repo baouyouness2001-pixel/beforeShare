@@ -1,0 +1,2 @@
+# Contributing
+BeforeShare is a privacy-first prototype. Keep the core independent of paid services, and never introduce telemetry or automatic uploads. Use synthetic data in bug reports, tests, screenshots, and examples; never post actual personal data, credentials, or private documents. For a new pattern, include a test for false positives and negative cases. Run `node --test tests/core.test.cjs` and test the view on desktop and phone. Report security concerns privately rather than including exploit details or real secrets in public issues.

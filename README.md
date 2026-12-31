@@ -32,4 +32,7 @@ node --test tests/core.test.cjs
 - Accessible image masking controls and secure document handling.
 - A source-checking workflow for AI answers without unsupported accuracy claims.
 
+## Extra tools
+- [`video-downloader/`](video-downloader/README.md) — a small local video downloader (Python + yt-dlp). Paste any video link (YouTube, TikTok, Instagram, Facebook, X...) and download it as a video file (best quality / 1080p / 720p / 480p) or as MP3 audio. It runs on your own machine and needs internet only for the downloads themselves. Setup guide (Darija + Arabic): [video-downloader/README.md](video-downloader/README.md).
+
 Contributions welcome! See CONTRIBUTING.md. Code: MIT.
